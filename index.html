@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raj Mali | VLSI &amp; Neuromorphic Computing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ CIRCUIT CANVAS BACKGROUND ============ -->
+  <canvas id="circuit-canvas"></canvas>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">RM<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">Raj Mali</h1>
+      <div class="hero-typing-wrapper reveal">
+        <span class="hero-static">I design </span>
+        <span class="hero-typed" id="typed-text"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-tagline reveal">
+        Bridging biological neural architectures with silicon &mdash;
+        from transistor-level SRAM to spiking neural networks on FPGA.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-number" data-target="9.44">0</span>
+          <span class="stat-label">CGPA / 10</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="9" data-suffix="x">0</span>
+          <span class="stat-label">Power Reduction</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="32" data-suffix="-bit">0</span>
+          <span class="stat-label">RISC-V Processor</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <p>Scroll to explore</p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a third-year <strong>Electronics &amp; Computer Science</strong> student at
+            Vidyalankar Institute of Technology, Mumbai, with a deep passion for understanding
+            computing at its most fundamental level &mdash; the transistor.
+          </p>
+          <p>
+            My journey started with building circuits from raw logic gates, deliberately avoiding
+            microcontrollers to truly understand digital design. That instinct to reach for the
+            transistor before the library call now drives my research in
+            <strong>neuromorphic computing</strong> and <strong>VLSI design</strong>.
+          </p>
+          <p>
+            I believe the next generation of computing will look less like a CPU and more like
+            a brain. My work sits at that intersection &mdash; designing hardware that processes
+            information the way biological systems do: efficiently, adaptively, and at ultra-low power.
+          </p>
+        </div>
+        <div class="about-highlights reveal">
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+            </div>
+            <h3>Education</h3>
+            <p><strong>B.Tech, ECE</strong><br />VIT Mumbai | 9.44 CGPA<br/>Gold Medal in CS (10th)</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+            <h3>Research Focus</h3>
+            <p>Neuromorphic Computing<br/>SRAM Design &amp; Analysis<br/>Spiking Neural Networks</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+            </div>
+            <h3>Achievements</h3>
+            <p>NPTEL Silver Medal<br/>Hackathon Winner<br/>District Badminton Champ</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="section section-alt" id="research">
+    <div class="container">
+      <h2 class="section-title reveal">Research</h2>
+      <div class="research-card reveal">
+        <div class="research-badge">Paper</div>
+        <h3>Voltage Scaling and Stability Trade-offs in 6T versus 12T SRAM Cells</h3>
+        <p class="research-authors">Harshal More*, Sanika Sonavane*, <strong>Raj Mali*</strong>, Prof. Akhil Masurkar</p>
+        <p class="research-venue">Vidyalankar Institute of Technology &middot; 180nm CMOS &middot; Cadence Virtuoso</p>
+        <div class="research-highlights">
+          <div class="research-stat">
+            <span class="research-stat-number">9&times;</span>
+            <span class="research-stat-label">Power Reduction</span>
+          </div>
+          <div class="research-stat">
+            <span class="research-stat-number">2.6&times;</span>
+            <span class="research-stat-label">Better SNM</span>
+          </div>
+          <div class="research-stat">
+            <span class="research-stat-number">0.3V</span>
+            <span class="research-stat-label">Min Operating Voltage</span>
+          </div>
+          <div class="research-stat">
+            <span class="research-stat-number">4.82&times;</span>
+            <span class="research-stat-label">Area Trade-off</span>
+          </div>
+        </div>
+        <p class="research-desc">
+          Performed butterfly curve analysis and DC sweep characterization comparing 6T and 12T
+          SRAM topologies. Demonstrated that 12T cells eliminate read disturb entirely and enable
+          sub-0.5V operation with 9&times; dynamic power reduction &mdash; at the cost of 4.82&times;
+          area overhead. Directly relevant to ultra-low-power IoT, biomedical SoCs, and
+          neuromorphic memory arrays.
+        </p>
+        <div class="research-tags">
+          <span>SRAM</span>
+          <span>Voltage Scaling</span>
+          <span>SNM</span>
+          <span>Butterfly Curve</span>
+          <span>Low-Power</span>
+          <span>IoT</span>
+        </div>
+      </div>
+
+      <div class="research-card reveal" style="margin-top: 1.5rem;">
+        <div class="research-badge badge-active">Active Research</div>
+        <h3>Neuromorphic Computing &amp; Brain-Inspired Architectures</h3>
+        <p class="research-desc">
+          Exploring the design space of hardware-efficient brain-inspired computing. Currently studying
+          Artificial Neural Networks (ANN) and Spiking Neural Networks (SNN) with a focus on translating
+          biological neuron dynamics &mdash; synaptic plasticity, membrane potentials, spike-timing-dependent
+          plasticity (STDP) &mdash; into scalable CMOS and FPGA implementations.
+        </p>
+        <ul class="research-list">
+          <li>Spike generator architectures for SNN on Xilinx FPGA using stochastic neuron models</li>
+          <li>Floating-gate MOSFET neuron concept: multiple control gates as dendritic inputs</li>
+          <li>Sub-threshold MOSFET operation for analog synaptic weight emulation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+
+      <div class="project-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="vlsi">VLSI / FPGA</button>
+        <button class="filter-btn" data-filter="software">Software</button>
+        <button class="filter-btn" data-filter="hardware">Hardware</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- RISC-V -->
+        <div class="project-card reveal" data-category="vlsi">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+            </div>
+            <span class="project-tag">VLSI</span>
+          </div>
+          <h3>32-bit RISC-V Processor</h3>
+          <p>Designed a complete 32-bit RISC-V processor with 16-bit ALU, external memory interfacing, and multi-sensor peripheral integration (DHT11, ultrasonic, IR) on Xilinx FPGA.</p>
+          <div class="project-tech">
+            <span>Verilog</span><span>Vivado</span><span>FPGA</span><span>FSM</span>
+          </div>
+        </div>
+
+        <!-- SNN Spike Generator -->
+        <div class="project-card reveal" data-category="vlsi">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <span class="project-tag tag-research">Research</span>
+          </div>
+          <h3>SNN Spike Generator on FPGA</h3>
+          <p>Hardware spike generator emulating biological neuron spiking behavior using stochastic RNG-based neuron models. Targeting minimal power and resource utilization for edge neuromorphic applications.</p>
+          <div class="project-tech">
+            <span>Verilog</span><span>Vivado</span><span>SNN</span><span>Artix-7</span>
+          </div>
+        </div>
+
+        <!-- UART-BLE IP -->
+        <div class="project-card reveal" data-category="vlsi">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.858 15.355-5.858 21.213 0"/></svg>
+            </div>
+            <span class="project-tag">IP Core</span>
+          </div>
+          <h3>UART-BLE Communication IP</h3>
+          <p>Reusable IP core for UART-to-BLE data bridging. Deployed in a smart-home prototype enabling real-time mobile-to-FPGA control of lights and motors via Bluetooth.</p>
+          <div class="project-tech">
+            <span>Verilog</span><span>IP Design</span><span>BLE</span><span>FPGA</span>
+          </div>
+        </div>
+
+        <!-- E-Yantra -->
+        <div class="project-card reveal" data-category="vlsi">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m14 0h2M3 15h2m14 0h2M7 7h10v10H7z"/></svg>
+            </div>
+            <span class="project-tag">Competition</span>
+          </div>
+          <h3>E-Yantra Maze Solver</h3>
+          <p>IIT Bombay's E-Yantra robotics competition. Designed a maze-solving algorithm implemented entirely in Verilog with FSM-controlled multi-sensor integration.</p>
+          <div class="project-tech">
+            <span>Verilog</span><span>FSM</span><span>Sensors</span>
+          </div>
+        </div>
+
+        <!-- Capacitive Piano -->
+        <div class="project-card reveal" data-category="vlsi">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM21 16c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/></svg>
+            </div>
+            <span class="project-tag">VLSI</span>
+          </div>
+          <h3>Capacitive Touch Piano</h3>
+          <p>Touch-sensitive musical instrument on FPGA using frequency modulation and scaling techniques for accurate multi-octave tone synthesis.</p>
+          <div class="project-tech">
+            <span>Verilog</span><span>FPGA</span><span>Freq. Modulation</span>
+          </div>
+        </div>
+
+        <!-- GhostType -->
+        <div class="project-card reveal" data-category="software">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+            </div>
+            <span class="project-tag tag-software">Software</span>
+          </div>
+          <h3>GhostType &mdash; AI Typing Assistant</h3>
+          <p>Multi-process Electron + Python desktop app integrating Mistral AI &amp; Gemini Vision API. Features multi-process IPC, thread-safe keystroke monitoring, voice-to-text, and &lt;200ms latency. 42 unit tests.</p>
+          <div class="project-tech">
+            <span>Electron</span><span>Python</span><span>Mistral AI</span><span>Gemini</span>
+          </div>
+        </div>
+
+        <!-- ELECTRO-Inventory -->
+        <div class="project-card reveal" data-category="software">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            </div>
+            <span class="project-tag tag-software">Software</span>
+          </div>
+          <h3>ELECTRO-Inventory</h3>
+          <p>Full-stack real-time inventory management system with SQL backend, dual-login portal, low-stock alerts, and profit tracking. Deployed in multiple retail stores.</p>
+          <div class="project-tech">
+            <span>SQL</span><span>HTML/CSS/JS</span><span>Full-Stack</span>
+          </div>
+        </div>
+
+        <!-- Hardware Logic -->
+        <div class="project-card reveal" data-category="hardware">
+          <div class="project-header">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+            </div>
+            <span class="project-tag tag-hw">Hardware</span>
+          </div>
+          <h3>Pure Logic Digital Systems</h3>
+          <p>Fastest Finger First game, Ultrasonic Radar (30m range), Peltier liquid cooler with live temp readout &mdash; all built with discrete gates and flip-flops, zero microcontrollers.</p>
+          <div class="project-tech">
+            <span>AND/OR Gates</span><span>D Flip-Flops</span><span>PCB</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <h3>HDL &amp; VLSI Design</h3>
+          <div class="skill-tags">
+            <span>Verilog</span><span>VHDL</span><span>FPGA Design</span><span>IP Development</span><span>CMOS Design</span><span>SRAM Architecture</span><span>FSM Design</span><span>Testbench &amp; Verification</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>EDA Tools</h3>
+          <div class="skill-tags">
+            <span>Xilinx Vivado</span><span>Cadence Virtuoso</span><span>Intel Quartus</span><span>MATLAB / Simulink</span><span>EasyEDA</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>Processor &amp; Architecture</h3>
+          <div class="skill-tags">
+            <span>RISC-V</span><span>ALU Design</span><span>Memory Interfacing</span><span>Peripheral Integration</span><span>XADC</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>Programming</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>C / C++</span><span>Java</span><span>SQL</span><span>JavaScript</span><span>MATLAB</span><span>Dart (Flutter)</span><span>CUDA (learning)</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="skill-tags">
+            <span>Git / GitHub</span><span>Electron</span><span>Django</span><span>React</span><span>Linux</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>Hardware</h3>
+          <div class="skill-tags">
+            <span>PCB Design &amp; Soldering</span><span>Oscilloscope</span><span>Logic Analyzers</span><span>IoT Prototyping</span><span>Signal Analysis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>R&amp;D Intern</h3>
+              <span class="timeline-date">May 2025 &mdash; Aug 2025</span>
+            </div>
+            <p class="timeline-company">Prosmart Solutions, India</p>
+            <ul>
+              <li>Prototyped hardware products (dehumidifier, automated alert systems) using discrete logic components for high reliability and low cost</li>
+              <li>Developed a Flutter mobile app for inventory management with Google Sheets API integration</li>
+              <li>Performed component-level debugging, soldering, and repair of industrial PCBs</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>B.Tech &mdash; Electronics &amp; Computer Science</h3>
+              <span class="timeline-date">2023 &mdash; 2027</span>
+            </div>
+            <p class="timeline-company">Vidyalankar Institute of Technology, Mumbai</p>
+            <ul>
+              <li>CGPA: 9.44/10 (average) &middot; 9.82/10 (highest semester)</li>
+              <li>IEEE Photography &amp; Videography Head &middot; VCC Senior Core</li>
+              <li>Represented college in inter-college chess and badminton tournaments</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <h2 class="section-title reveal">Achievements</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal">
+          <div class="achievement-emoji">&#127941;</div>
+          <h3>NPTEL Silver Medal</h3>
+          <p>Joy of Computing using Python &mdash; IIT Madras (81%)</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-emoji">&#127942;</div>
+          <h3>1st Prize</h3>
+          <p>DigiGo Hardware Hackathon</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-emoji">&#127944;</div>
+          <h3>3rd Prize</h3>
+          <p>Zero-True International Hackathon</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-emoji">&#127941;</div>
+          <h3>District Champion</h3>
+          <p>Badminton &middot; 4th in Intra-State</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-emoji">&#127951;</div>
+          <h3>National Cricket</h3>
+          <p>Under-13 National Level Representative</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-emoji">&#129351;</div>
+          <h3>Gold Medal</h3>
+          <p>Computer Science &mdash; 10th Standard (ICSE)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications</h2>
+      <div class="cert-grid reveal">
+        <div class="cert-item">
+          <span class="cert-icon">&#9670;</span>
+          <span>Digital Design with Verilog</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-icon">&#9670;</span>
+          <span>CMOS Digital VLSI Design</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-icon">&#9670;</span>
+          <span>NPTEL &mdash; Joy of Computing (Python), IIT Madras</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-icon">&#9670;</span>
+          <span>MATLAB Onramp &amp; Simulink Onramp &mdash; MathWorks</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-icon">&#9670;</span>
+          <span>Control Systems Onramp &mdash; MathWorks</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-container">
+      <h2 class="section-title reveal">Let's Connect</h2>
+      <p class="contact-subtitle reveal">
+        Open to research collaborations, internship opportunities, and conversations
+        about neuromorphic computing and VLSI design.
+      </p>
+      <div class="contact-links reveal">
+        <a href="mailto:22.raj.mali@gmail.com" class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">22.raj.mali@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/raj-mali" target="_blank" class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+          </div>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">Raj Mali</span>
+        </a>
+        <a href="tel:+918080555041" class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+91-8080555041</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built by <strong>Raj Mali</strong></p>
+      <p class="footer-sub">VLSI &middot; Neuromorphic Computing &middot; Brain-Inspired Hardware</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
