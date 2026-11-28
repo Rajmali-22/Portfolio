@@ -1149,3 +1149,13 @@ body {
     padding: 1.5rem;
   }
 }
+
+/* ---------- PROJECT LINKS ---------- */
+.project-link {
+  color: inherit;
+  text-decoration: none;
+}
+.project-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
